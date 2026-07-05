@@ -1,0 +1,21 @@
+.featured{
+
+padding:80px 0;
+
+}
+
+.featured h2{
+
+text-align:center;
+margin-bottom:40px;
+font-size:34px;
+
+}
+
+.featured-grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+
+}

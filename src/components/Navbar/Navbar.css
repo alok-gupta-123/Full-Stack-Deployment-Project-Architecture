@@ -1,0 +1,42 @@
+.navbar{
+background:white;
+position:sticky;
+top:0;
+z-index:999;
+box-shadow:0 3px 15px rgba(0,0,0,.08);
+}
+
+.nav-container{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 0;
+
+}
+
+.logo{
+
+font-size:30px;
+font-weight:700;
+color:#2563eb;
+
+}
+
+.nav-links{
+
+display:flex;
+gap: 50px;
+align-items:center;
+
+}
+
+.nav-links a {
+  padding: 8px 12px;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #2563eb;
+}
